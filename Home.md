@@ -10,4 +10,12 @@ tokenID : 40913
   - ↑APIがあるのか？JSONで返るのか？そこがまだ良く分からない。(この辺か？[EthereumノードにJSON-RPC API経由でアクセスする](https://qiita.com/kanehara/items/5f09401813b52a326ac5))
   - そしてこれは画像ではない。画像はEthereumが持っているわけではなくIPFS が持っているんだと思う
 
+# API
+- [ERC721](https://docs.openzeppelin.com/contracts/4.x/erc721)
+  - ERC721に則ればTokenURIが取れる？
+- [ローカルブロックチェーン上でNFT（ERC-721）を作成した -独自コントラクト-](https://qiita.com/ksuhara/items/55296e5098bc27061d13#%E3%83%86%E3%82%B9%E3%83%88%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4)
+  - Ethereumに関する開発を便利にするフレームワークを提供してくれるライブラリがOpenZeppelin
+- [【solidity】スマートコントラクトで複雑なNFTを作るまで](https://cam-inc.co.jp/p/techblog/603394496142509097)
+
+# IPFS
 [IPFS Core](https://richardschneider.github.io/net-ipfs-core/)
