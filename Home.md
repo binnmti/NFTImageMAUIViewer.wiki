@@ -9,7 +9,8 @@ tokenID : 40913
   - これはEthereumに「コントラクトアドレス」と「トークンID」を渡せばtokenURIが取得出来ると書いてあるんだと思う。
   - ↑APIがあるのか？JSONで返るのか？そこがまだ良く分からない。(この辺か？[EthereumノードにJSON-RPC API経由でアクセスする](https://qiita.com/kanehara/items/5f09401813b52a326ac5))
   - そしてこれは画像ではない。画像はEthereumが持っているわけではなくIPFS が持っているんだと思う
-  - [infura](https://infura.io/)とweb3.jsを使っているが、一旦使わずに行けないかな？
+  - [infura](https://infura.io/)()とweb3.jsを使っているが、一旦使わずに行けないかな？
+  - [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-contracts)はEthereumに関する開発を便利にするフレームワークを提供してくれるライブラリ
 
 # API
 - [ERC721](https://docs.openzeppelin.com/contracts/4.x/erc721)
