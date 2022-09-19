@@ -1,11 +1,11 @@
+# Nethereumで実践
 - [Nethereum](https://github.com/Nethereum)で全部出来ないかな？
 - web3.Eth.GetContractでコントラクトアドレスとABIを渡す
 - ABI(Application Binary Interface)とは、スマートコントラクトの実行や変数の取得に必要な情報をまとめたもの
 - [Problem returning tokenURI(string) from contract](https://ethereum.stackexchange.com/questions/122452/problem-returning-tokenuristring-from-contract)
 - ipfsでトークンURLは変える。これはhttpで聞けてJSONが返ってくる。その中にimageUrlがあってそれが画像
 ----
-- [Nethereum 入門 (1) - 事始め](https://note.com/npaka/n/n2f83e595d548)
-----
+# 参考資料
 - [NFTをUnityで表示する](https://qiita.com/1221_japan/items/620f8b1aff5a26c94341)
   - これを読むと「コントラクトアドレス」と「トークンID」が分かれば画像は表示できるぽい
 ```
@@ -19,6 +19,11 @@ tokenID : 40913
   - そしてこれは画像ではない。画像はEthereumが持っているわけではなくIPFS が持っているんだと思う
   - [infura](https://infura.io/)()とweb3.jsを使っているが、一旦使わずに行けないかな？
   - [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-contracts)はEthereumに関する開発を便利にするフレームワークを提供してくれるライブラリ
+
+----
+# 今後やること？
+- [Nethereum 入門 (1) - 事始め](https://note.com/npaka/n/n2f83e595d548)
+- [NFTを作ってみた](https://zenn.dev/web3ten0/articles/2bc1e95481638f)
 
 # API
 - [ERC721](https://docs.openzeppelin.com/contracts/4.x/erc721)
