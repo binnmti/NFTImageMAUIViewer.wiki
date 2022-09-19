@@ -2,6 +2,9 @@
 - web3.Eth.GetContractでコントラクトアドレスとABIを渡す
 - ABI(Application Binary Interface)とは、スマートコントラクトの実行や変数の取得に必要な情報をまとめたもの
 - [Problem returning tokenURI(string) from contract](https://ethereum.stackexchange.com/questions/122452/problem-returning-tokenuristring-from-contract)
+- ipfsでトークンURLは変える。これはhttpで聞けてJSONが返ってくる。その中にimageUrlがあってそれが画像
+----
+- [Nethereum 入門 (1) - 事始め](https://note.com/npaka/n/n2f83e595d548)
 ----
 - [NFTをUnityで表示する](https://qiita.com/1221_japan/items/620f8b1aff5a26c94341)
   - これを読むと「コントラクトアドレス」と「トークンID」が分かれば画像は表示できるぽい
