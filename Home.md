@@ -1,4 +1,7 @@
 - [Nethereum](https://github.com/Nethereum)で全部出来ないかな？
+- web3.Eth.GetContractでコントラクトアドレスとABIを渡す
+- ABI(Application Binary Interface)とは、スマートコントラクトの実行や変数の取得に必要な情報をまとめたもの
+- [Problem returning tokenURI(string) from contract](https://ethereum.stackexchange.com/questions/122452/problem-returning-tokenuristring-from-contract)
 ----
 - [NFTをUnityで表示する](https://qiita.com/1221_japan/items/620f8b1aff5a26c94341)
   - これを読むと「コントラクトアドレス」と「トークンID」が分かれば画像は表示できるぽい
@@ -19,7 +22,7 @@ tokenID : 40913
   - ERC721に則ればTokenURIが取れる？
 - [ローカルブロックチェーン上でNFT（ERC-721）を作成した -独自コントラクト-](https://qiita.com/ksuhara/items/55296e5098bc27061d13#%E3%83%86%E3%82%B9%E3%83%88%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4)
   - Ethereumに関する開発を便利にするフレームワークを提供してくれるライブラリがOpenZeppelin
-- [【solidity】スマートコントラクトで複雑なNFTを作るまで](https://cam-inc.co.jp/p/techblog/603394496142509097)
+- [【solidity】スマートコントラクトで複雑なNFTを作るまで](https://cam-inc.co.jp/p/techblog/603394496142509097)←★良記事
 
 # IPFS
 [IPFS Core](https://richardschneider.github.io/net-ipfs-core/)
